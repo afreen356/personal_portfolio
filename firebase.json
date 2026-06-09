@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "macos": {
+        "default": {
+          "projectId": "afreen-portfolio",
+          "appId": "1:717894902678:ios:e147f4137b02ba0a0433b7",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "afreen-portfolio",
+          "configurations": {
+            "macos": "1:717894902678:ios:e147f4137b02ba0a0433b7",
+            "web": "1:717894902678:web:bb1b0509484c46640433b7"
+          }
+        }
+      }
+    }
+  },
+ "hosting": {
+  "public": "build/web",
+  "ignore": [
+    "firebase.json",
+    "**/.*",
+    "**/node_modules/**"
+  ],
+  "rewrites": [
+    {
+      "source": "**",
+      "destination": "/index.html"
+    }
+  ]
+}
+}
